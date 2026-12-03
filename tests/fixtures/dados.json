@@ -109,7 +109,7 @@
     "seguros",
     "dev"
    ],
-   "imagem_url": "https://nmlosqhywrxpcqlfuhcp.supabase.co/storage/v1/object/public/media/projetos/central-documentos/capa.webp?v=mwein2kv",
+   "imagem_url": "https://nmlosqhywrxpcqlfuhcp.supabase.co/storage/v1/object/public/media/projetos/central-documentos/capa.webp?v=mwf5o6gg",
    "galeria": [
     {
      "h": 900,
@@ -196,7 +196,7 @@
     "seguros",
     "adm"
    ],
-   "imagem_url": "https://nmlosqhywrxpcqlfuhcp.supabase.co/storage/v1/object/public/media/projetos/portfolio-rotinas-seguros/capa.webp?v=mwehojlt",
+   "imagem_url": "https://nmlosqhywrxpcqlfuhcp.supabase.co/storage/v1/object/public/media/projetos/portfolio-rotinas-seguros/capa.webp?v=mwf5occ9",
    "galeria": [
     {
      "h": 900,
@@ -297,7 +297,7 @@
    "categorias": [
     "adm"
    ],
-   "imagem_url": "https://nmlosqhywrxpcqlfuhcp.supabase.co/storage/v1/object/public/media/projetos/portfolio-rotinas-documentais/capa.webp?v=mwehoo8s",
+   "imagem_url": "https://nmlosqhywrxpcqlfuhcp.supabase.co/storage/v1/object/public/media/projetos/portfolio-rotinas-documentais/capa.webp?v=mwf5ogyt",
    "galeria": [
     {
      "h": 900,
@@ -390,7 +390,7 @@
    "categorias": [
     "adm"
    ],
-   "imagem_url": "https://nmlosqhywrxpcqlfuhcp.supabase.co/storage/v1/object/public/media/projetos/portfolio-rotinas-suprimentos/capa.webp?v=mwehotpk",
+   "imagem_url": "https://nmlosqhywrxpcqlfuhcp.supabase.co/storage/v1/object/public/media/projetos/portfolio-rotinas-suprimentos/capa.webp?v=mwf5omor",
    "galeria": [
     {
      "h": 900,
@@ -480,6 +480,132 @@
    }
   },
   {
+   "id": "8faece8a-7aa7-409b-b2fc-8debe2b406e3",
+   "slug": "planilha-cotacoes",
+   "titulo": "Planilha de cotações",
+   "papel": "Simulação de caso real · Dínamo Seguros",
+   "descricao_curta": "Planilha de cotações de seguros novos com dashboard: taxa de fechamento, volume em aberto, economia média e retornos vencidos, além de gráficos por status, ramo e seguradora.",
+   "descricao_completa": "Simulação da minha rotina na Dínamo Seguros (Analista de Seguros Pleno), com dados fictícios.\n\nSituação: pedidos de cotação chegando das imobiliárias parceiras e de indicações, em vários ramos ao mesmo tempo.\n\nTarefa: saber qual seguradora oferece o menor prêmio, acompanhar cada pedido e não deixar nenhum cliente sem retorno.\n\nAção: na aba Cotações, uma tabela com 18 pedidos de 03 a 13/11/2026, cada um com cliente, origem, ramo (Seguro Fiança, Incêndio Locatício, Residencial, Empresarial e Condomínio), prêmio nas seguradoras Alfa, Beta e Gama, status e data limite de retorno. Na aba Dashboard, os indicadores do período: 22% de taxa de fechamento (4 fechadas e 1 recusada), 13 cotações em negociação somando R$ 33.491 na melhor oferta, 7,5% de economia média entre o maior e o menor prêmio e 4 retornos vencidos, com mais 5 vencendo em até 3 dias. Três gráficos mostram as cotações por status, por ramo e qual seguradora oferece o menor preço.\n\nResultado: a melhor oferta aparece na hora e os retornos atrasados ficam em destaque, para agir antes de perder o cliente.",
+   "categoria": "seguros",
+   "categorias": [
+    "seguros",
+    "adm"
+   ],
+   "imagem_url": "https://nmlosqhywrxpcqlfuhcp.supabase.co/storage/v1/object/public/media/projetos/planilha-cotacoes/capa.webp?v=mwf5opb4",
+   "galeria": [
+    {
+     "h": 775,
+     "w": 1400,
+     "url": "https://nmlosqhywrxpcqlfuhcp.supabase.co/storage/v1/object/public/media/projetos/planilha-cotacoes/desktop-01-dashboard.webp?v=mwf5jk61",
+     "legenda": "Dashboard de Cotações: taxa de fechamento, volume em aberto, economia média, retornos vencidos e gráficos por status, ramo e seguradora.",
+     "dispositivo": "desktop"
+    },
+    {
+     "h": 805,
+     "w": 1905,
+     "url": "https://nmlosqhywrxpcqlfuhcp.supabase.co/storage/v1/object/public/media/projetos/planilha-cotacoes/desktop-02-tabela.webp?v=mwf5jkt3",
+     "legenda": "Aba Cotações: os 18 pedidos com ramo, prêmio das 3 seguradoras e status de cada cotação.",
+     "dispositivo": "desktop"
+    }
+   ],
+   "tecnologias": [
+    "Google Sheets",
+    "Dashboard",
+    "Ramos Elementares",
+    "Seguro Fiança"
+   ],
+   "funcionalidades": [
+    "Prêmio de 3 seguradoras lado a lado",
+    "Dashboard com 6 indicadores",
+    "Gráficos por status, ramo e seguradora",
+    "Alerta de retornos vencidos"
+   ],
+   "conquistas": [
+    "Melhor oferta identificada na hora",
+    "Retornos atrasados à vista"
+   ],
+   "link_projeto": "https://docs.google.com/spreadsheets/d/1pWZiqRPBGsjYZBtfBa6cFX3hAFOSEEnA1vvvU6aGLQc/edit?usp=sharing",
+   "link_github": null,
+   "data_projeto": "2026-11-13",
+   "destaque": true,
+   "bloqueado": false,
+   "professional_history_id": "45182f24-85b8-4941-86c4-9fd3a7b001b2",
+   "ordem": 5,
+   "i18n": {
+    "en": {
+     "papel": "Simulation of a real case · Dínamo Seguros",
+     "titulo": "Insurance quotes spreadsheet",
+     "descricao_curta": "New insurance quotes spreadsheet with a dashboard: close rate, open volume, average savings and overdue replies, plus charts by status, line and insurer.",
+     "descricao_completa": "Simulation of my routine at Dínamo Seguros, with fictitious data.\n\nThe Quotes tab lists 18 requests from Nov 3 to 13, 2026, each with client, source, line of insurance, the premium from insurers Alfa, Beta and Gama, status and reply deadline.\n\nThe Dashboard tab shows the period at a glance: 22% close rate (4 closed, 1 declined), 13 quotes in negotiation worth R$ 33,491 at the best offer, 7.5% average savings between the highest and lowest premium and 4 overdue replies, plus charts by status, by line and by which insurer offers the lowest price.\n\nResult: the best offer shows up right away and late replies stand out before the client is lost."
+    },
+    "es": {
+     "papel": "Simulación de caso real · Dínamo Seguros",
+     "titulo": "Planilla de cotizaciones",
+     "descricao_curta": "Planilla de cotizaciones de seguros nuevos con dashboard: tasa de cierre, volumen abierto, ahorro medio y respuestas vencidas, además de gráficos por estado, ramo y aseguradora.",
+     "descricao_completa": "Simulación de mi rutina en Dínamo Seguros, con datos ficticios.\n\nLa pestaña Cotizaciones reúne 18 solicitudes del 3 al 13/11/2026, cada una con cliente, origen, ramo, prima en las aseguradoras Alfa, Beta y Gama, estado y fecha límite de respuesta.\n\nLa pestaña Dashboard muestra el período de un vistazo: 22% de tasa de cierre (4 cerradas y 1 rechazada), 13 cotizaciones en negociación que suman R$ 33.491 en la mejor oferta, 7,5% de ahorro medio entre la prima más alta y la más baja y 4 respuestas vencidas, con gráficos por estado, por ramo y por aseguradora con el menor precio.\n\nResultado: la mejor oferta aparece al instante y las respuestas atrasadas quedan a la vista antes de perder al cliente."
+    }
+   }
+  },
+  {
+   "id": "0f4ec0cc-8457-4d29-bd3a-8230ed9d819b",
+   "slug": "planilha-atendimentos",
+   "titulo": "Planilha de atendimentos",
+   "papel": "Simulação de caso real · Dínamo Seguros",
+   "descricao_curta": "Registro dos atendimentos da semana por protocolo, com canal, tipo de demanda, documento envolvido, prioridade, status e tempo gasto.",
+   "descricao_completa": "Simulação da minha rotina na Dínamo Seguros (Analista de Seguros Pleno), com dados fictícios.\n\nSituação: pedidos chegando por e-mail, telefone, WhatsApp e no presencial, de clientes, imobiliárias e de outros setores da empresa.\n\nTarefa: registrar cada demanda e acompanhar até a conclusão, sem perder prazo.\n\nAção: planilha com 19 atendimentos de 09 a 13/11/2026, cada um com protocolo, data e hora, canal, solicitante, tipo de demanda (segunda via de boleto, envio de apólice, endosso, abertura e acompanhamento de sinistro, pendência de documentos, conferência de comissões e organização do arquivo), documento envolvido, prioridade, status e tempo de atendimento em minutos.\n\nResultado: pendências de alta prioridade à vista e noção real de quanto tempo cada tipo de demanda consome.",
+   "categoria": "adm",
+   "categorias": [
+    "adm",
+    "seguros"
+   ],
+   "imagem_url": "https://nmlosqhywrxpcqlfuhcp.supabase.co/storage/v1/object/public/media/projetos/planilha-atendimentos/capa.webp?v=mwf5orxy",
+   "galeria": [
+    {
+     "h": 730,
+     "w": 1905,
+     "url": "https://nmlosqhywrxpcqlfuhcp.supabase.co/storage/v1/object/public/media/projetos/planilha-atendimentos/desktop-01-tabela.webp?v=mwf5jmwe",
+     "legenda": "Tabela de atendimentos: protocolo, canal, solicitante, demanda, documento, prioridade e status de cada pedido da semana.",
+     "dispositivo": "desktop"
+    }
+   ],
+   "tecnologias": [
+    "Google Sheets",
+    "Atendimento ao cliente",
+    "Gestão documental"
+   ],
+   "funcionalidades": [
+    "Protocolo para cada atendimento",
+    "Canal e solicitante registrados",
+    "Prioridade e status",
+    "Tempo de atendimento em minutos"
+   ],
+   "conquistas": [
+    "Nenhuma demanda sem dono",
+    "Pendências urgentes à vista"
+   ],
+   "link_projeto": "https://docs.google.com/spreadsheets/d/1YQIHzefblk2Hk3Q-r-C-jtEfpx-1WmndtFKLqSCkelo/edit?usp=sharing",
+   "link_github": null,
+   "data_projeto": "2026-11-13",
+   "destaque": true,
+   "bloqueado": false,
+   "professional_history_id": "45182f24-85b8-4941-86c4-9fd3a7b001b2",
+   "ordem": 6,
+   "i18n": {
+    "en": {
+     "papel": "Simulation of a real case · Dínamo Seguros",
+     "titulo": "Customer service log",
+     "descricao_curta": "Weekly log of requests by protocol number, with channel, request type, document, priority, status and time spent.",
+     "descricao_completa": "Simulation of my routine at Dínamo Seguros, with fictitious data.\n\nThe spreadsheet lists 19 requests from Nov 9 to 13, 2026, received by email, phone, WhatsApp, in person or from other departments: duplicate payment slips, policy delivery, endorsements, claims, missing documents, commission checks and filing. Each one has priority, status and time spent in minutes.\n\nResult: high-priority items in plain sight and a real sense of how long each type of request takes."
+    },
+    "es": {
+     "papel": "Simulación de caso real · Dínamo Seguros",
+     "titulo": "Planilla de atenciones",
+     "descricao_curta": "Registro semanal de atenciones por protocolo, con canal, tipo de solicitud, documento, prioridad, estado y tiempo dedicado.",
+     "descricao_completa": "Simulación de mi rutina en Dínamo Seguros, con datos ficticios.\n\nLa planilla reúne 19 atenciones del 9 al 13/11/2026, recibidas por correo, teléfono, WhatsApp, en persona o de otros sectores: segunda vía de boleto, envío de póliza, endosos, siniestros, documentos pendientes, conferencia de comisiones y archivo. Cada una con prioridad, estado y tiempo en minutos.\n\nResultado: pendientes de alta prioridad a la vista y noción real del tiempo que consume cada tipo de solicitud."
+    }
+   }
+  },
+  {
    "id": "c0c5030a-f896-42cf-96c5-514a7dc2fe18",
    "slug": "starbucks",
    "titulo": "Landing page Starbucks",
@@ -490,7 +616,7 @@
    "categorias": [
     "dev"
    ],
-   "imagem_url": "https://nmlosqhywrxpcqlfuhcp.supabase.co/storage/v1/object/public/media/projetos/starbucks/capa.webp?v=mwbkzf9t",
+   "imagem_url": "https://nmlosqhywrxpcqlfuhcp.supabase.co/storage/v1/object/public/media/projetos/starbucks/capa.webp?v=mwf5otun",
    "galeria": [
     {
      "h": 900,
@@ -518,7 +644,7 @@
    "destaque": true,
    "bloqueado": false,
    "professional_history_id": null,
-   "ordem": 5,
+   "ordem": 7,
    "i18n": {
     "en": {
      "papel": "Full development",

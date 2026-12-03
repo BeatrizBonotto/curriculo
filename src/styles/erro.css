@@ -1,0 +1,29 @@
+/* Página 404 da Beatriz: cartão de papelaria com moldura dupla, números em Cormorant e assinatura em Great Vibes. Usa os tokens de base.css (claro/escuro). */
+.erro-corpo { min-height: 100svh; display: flex; flex-direction: column; background:
+  radial-gradient(46rem 30rem at 12% -8%, rgba(var(--acento-rgb), .16), transparent 62%),
+  radial-gradient(40rem 28rem at 100% 100%, rgba(var(--acento-rgb), .12), transparent 60%), var(--bg); }
+.erro-pular { position: absolute; left: -999px; top: 8px; z-index: 20; background: var(--tinta); color: var(--bg); padding: 10px 16px; border-radius: 8px; } .erro-pular:focus { left: 8px; }
+.erro-topo { padding: 18px var(--margem) 0; }
+.erro-assinatura { display: inline-block; font-family: 'Great Vibes', cursive; font-size: 2.3rem; line-height: 1; color: var(--acento); padding-top: 4px; }
+.erro { flex: 1; display: grid; place-items: center; padding: clamp(18px, 4svh, 44px) var(--margem) clamp(30px, 7svh, 72px); }
+.erro-cartao { position: relative; display: grid; justify-items: center; text-align: center; gap: 12px; width: min(640px, 100%); padding: clamp(32px, 6vw, 60px) clamp(22px, 6vw, 56px) clamp(30px, 5vw, 48px);
+  background: var(--superficie); border: 1px solid var(--linha-forte); border-radius: 28px; box-shadow: var(--sombra); }
+.erro-cartao::before { content: ""; position: absolute; inset: 9px; border: 1px solid var(--linha); border-radius: 20px; pointer-events: none; } /* moldura interna, como papelaria */
+.erro-pasta { width: clamp(150px, 34vw, 210px); height: auto; color: var(--acento); overflow: visible; }
+.erro-pasta-fundo { fill: color-mix(in srgb, var(--acento) 14%, var(--superficie)); } .erro-pasta-frente { fill: var(--superficie); }
+.erro-folha { fill: var(--superficie); transform-box: fill-box; animation: erro-folha 6s ease-in-out infinite; }
+.erro-lupa { transform-box: fill-box; transform-origin: 85% 88%; animation: erro-lupa 5s ease-in-out infinite; }
+.erro-lupa circle:first-child { fill: color-mix(in srgb, var(--acento) 10%, transparent); }
+.erro-script { font: 400 clamp(2rem, 1.4rem + 2.4vw, 2.8rem)/1 'Great Vibes', cursive; color: var(--acento); margin: 2px 0 -6px; transform: rotate(-3deg); }
+.erro-num { font: italic 600 clamp(5.5rem, 3rem + 14vw, 9.5rem)/.85 var(--titulo); letter-spacing: -.02em; color: transparent; background: linear-gradient(160deg, var(--acento), var(--acento-claro)); -webkit-background-clip: text; background-clip: text; user-select: none; padding-inline: .06em; }
+.erro h1 { font: 600 clamp(1.7rem, 1.2rem + 2vw, 2.5rem)/1.08 var(--titulo); letter-spacing: -.01em; text-wrap: balance; }
+.erro-ornamento { display: block; width: 120px; height: 9px; background: radial-gradient(circle, var(--acento) 0 3px, transparent 3.5px) center / 9px 9px no-repeat, linear-gradient(90deg, transparent, var(--linha-forte) 20%, var(--linha-forte) 42%, transparent 42%, transparent 58%, var(--linha-forte) 58%, var(--linha-forte) 80%, transparent) center / 100% 1px no-repeat; margin-block: 2px; }
+.erro-sub { color: var(--tinta-2); max-width: 44ch; text-wrap: pretty; }
+.erro-caminho code { display: inline-block; max-width: 100%; padding: 5px 14px; border: 1px dashed var(--linha-forte); border-radius: 999px; font: 500 .8rem/1.4 ui-monospace, Consolas, monospace; color: var(--tinta-3); overflow-wrap: anywhere; }
+.erro-acoes { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 8px; }
+.erro-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 22px; font-size: .9rem; }
+.erro-links a { color: var(--tinta-2); padding-block: 8px; text-decoration: underline; text-decoration-color: var(--linha-forte); text-underline-offset: 5px; } .erro-links a:hover { color: var(--acento); text-decoration-color: var(--acento); }
+.erro-rodape { padding: 0 var(--margem) 22px; text-align: center; color: var(--tinta-3); font-size: .8rem; }
+@keyframes erro-folha { 50% { transform: translateY(-5px); } }
+@keyframes erro-lupa { 0%, 100% { transform: rotate(-5deg); } 50% { transform: rotate(7deg) translateX(3px); } }
+@media (prefers-reduced-motion: reduce) { .erro-folha, .erro-lupa { animation: none; } }
