@@ -239,7 +239,7 @@ test('números: valor real no HTML sem JS e no DOM durante a contagem', async ({
   await expect(primeiro).toHaveAttribute('data-mostra', /\d/); // a contagem visual aconteceu
   await expect(primeiro).not.toHaveClass(/contando/);
   const textos = await page.evaluate(() => [...new Set(window.textosNumeros)]);
-  expect(textos.sort()).toEqual(esperados.map(m => m[1]).sort());
+  expect(textos.sort()).toEqual([...new Set(esperados.map(m => m[1]))].sort()); // textos é um Set: números repetidos aparecem uma vez
 });
 
 test('currículo: o botão do menu abre a página e "Baixar PDF" segue a versão escolhida', async ({ page }) => {
